@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://th3game777.github.io/free-spreadsheet-templates/sitemap.xml
